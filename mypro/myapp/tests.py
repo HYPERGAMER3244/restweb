@@ -12,3 +12,4 @@ class HomePageTests(TestCase):
         self.assertContains(response, 'Our New Menu')
         self.assertContains(response, 'Book a table')
         self.assertContains(response, 'Opening Hours')
+        self.assertContains(response, 'Rohith Krishna K -26010888')

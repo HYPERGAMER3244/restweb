@@ -106,7 +106,7 @@ Publish the website in Localhost.
                 </svg>
             </a>
             <div class="footer-rule"></div>
-            <p class="credit">Designed and Developed by <span>Dr.R.Selvakumar</span></p>
+            <p class="credit">Designed and Developed by <span>Rohith Krishna K -26010888</span></p>
         </footer>
     </div>
 </body>
